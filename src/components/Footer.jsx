@@ -1,0 +1,24 @@
+// Footer: same as components/footer.html on the regular site.
+export default function Footer() {
+    return (
+        <footer>
+            <nav>
+                <a href="https://webpages.charlotte.edu/">CLT Web</a> |{" "}
+                <a href="https://novnov111.github.io/mmerino4.github.io/">GitHub.io</a> |{" "}
+                <a href="https://github.com/novnov111">GitHub</a> |{" "}
+                <a href="https://www.freecodecamp.org/mmerino4">freeCodeCamp</a> |{" "}
+                <a href="https://www.codecademy.com/profiles/michaelmerino11">Codecademy</a> |{" "}
+                <a href="https://www.linkedin.com/in/michael-undefined-489778436/">LinkedIn</a>
+            </nav>
+
+            <p>Certified in HTML and CSS by freeCodeCamp</p>
+
+            <p>
+                <a href="https://novnov111.github.io/mmerino4.github.io/itis3135/michaelmerinodesigns.com/index.html">
+                    Designed by Michael Merino 2026{" "}
+                </a> | Certified in{" "}
+                <a href="https://www.freecodecamp.org/certification/mmerino4/responsive-web-design-v9">Responsive Web Design</a>
+            </p>
+        </footer>
+    );
+}

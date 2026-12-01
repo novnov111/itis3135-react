@@ -1,0 +1,111 @@
+/* Copied from the course site's styles/default.css.
+   Only the rules used by the Home, Introduction, Contract, and About pages are kept,
+   so these four pages look exactly the same as on the regular site. */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #848493;
+    color: #7e4c1e;
+    margin: 0;
+    padding: 20px 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ---- Typography ---- */
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+    color: #3d2b2b;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+    color: #3d2b2b;
+}
+
+h6 {
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+    color: #3d2b2b;
+    font-size: 2em;
+    white-space: nowrap;
+    margin: 15px 0;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    padding: 5px 10px;
+}
+
+a {
+    color: #3d2b2b;
+    text-decoration: underline;
+}
+
+/* ---- Dividers ---- */
+hr {
+    border: none;
+    border-top: 3px solid #3d2b2b;
+    margin: 20px 0;
+}
+
+/* ---- Floated feature photo ---- */
+.feature-photo {
+    float: right;
+    max-width: 250px;
+    margin: 50px 0 50px 10px;
+    text-align: center;
+}
+
+.feature-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+}
+
+/* Clear the float after main content */
+main::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ---- Footer ---- */
+footer {
+    text-align: center;
+    padding-top: 10px;
+}
+
+footer nav a {
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .feature-photo {
+        float: none;
+        margin: 20px auto;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 5px;
+    }
+}
